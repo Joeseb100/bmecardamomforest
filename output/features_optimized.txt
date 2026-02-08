@@ -1,0 +1,14 @@
+OPTIMIZED FEATURES FOR ESP32
+======================================================================
+
+features[0] = mean
+features[1] = std
+features[2] = max
+features[3] = cv
+features[4] = skew
+features[5] = peak_mean_ratio
+features[6] = diff_std
+
+Total: 7 features
+
+Classes: 0=AIR, 1=TEA, 2=CINNAMON
