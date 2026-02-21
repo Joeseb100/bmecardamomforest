@@ -1,0 +1,51 @@
+{
+  "model_type": "RandomForestClassifier",
+  "best_params": {
+    "max_depth": 8,
+    "min_samples_leaf": 5,
+    "min_samples_split": 10,
+    "n_estimators": 30
+  },
+  "feature_names": [
+    "mean",
+    "median",
+    "std",
+    "min",
+    "max",
+    "range",
+    "cv",
+    "skewness",
+    "kurtosis",
+    "slope"
+  ],
+  "classes": [
+    "Cardamom",
+    "Clean Air",
+    "Coffee Powder"
+  ],
+  "n_features": 10,
+  "n_classes": 3,
+  "cv_score": 0.9725891291642315,
+  "train_accuracy": 0.993127147766323,
+  "val_accuracy": 0.9047619047619048,
+  "test_accuracy": 0.9365079365079365,
+  "confusion_matrix": [
+    [
+      19,
+      0,
+      1
+    ],
+    [
+      0,
+      22,
+      0
+    ],
+    [
+      3,
+      0,
+      18
+    ]
+  ],
+  "model_size_kb": 54.3359375,
+  "random_state": 42
+}
